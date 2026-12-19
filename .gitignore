@@ -1,0 +1,15 @@
+# large files, rebuilt by data/prepare_classical.py and train.py
+data/classical.txt
+data/poems.parquet
+data/*.bpe*.json
+
+# trained models
+runs/
+*.pt
+
+# not part of the project
+local/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/

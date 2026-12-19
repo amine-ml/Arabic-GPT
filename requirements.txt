@@ -1,0 +1,4 @@
+torch>=2.1
+numpy
+matplotlib
+pyarrow      # only for data/prepare_classical.py
